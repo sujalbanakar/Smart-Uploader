@@ -371,12 +371,15 @@ const SmartUploader = () => {
                           title={`Chunk ${c.index}`}
                           className={`
                             aspect-square rounded-[2px] transition-all duration-300
+        flex items-center justify-center text-[20px] font-mono font-medium select-none
                             ${c.status === 'success' ? 'bg-green-500 shadow-sm scale-100' : 
                               c.status === 'uploading' ? 'bg-yellow-400 shadow-[0_0_8px_rgba(250,204,21,0.8)] scale-110 z-10 ring-1 ring-white' : 
                               c.status === 'error' ? 'bg-red-500' : 
                               'bg-slate-200 hover:bg-slate-300'}
                           `}
-                        />
+                        >
+                          {c.index}
+                        </div>
                       ))}
                     </div>
                   </div>
