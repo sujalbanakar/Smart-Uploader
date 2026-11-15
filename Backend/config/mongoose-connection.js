@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 import debug from 'debug';
-import '../env.js';
+import './env.js';
 
 const mongooseDebug = debug('development:mongoose');
 
