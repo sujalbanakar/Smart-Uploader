@@ -58,6 +58,7 @@ const SmartUploader = () => {
     setUploadStats({ speed: 0, eta: null });
     setUploadStatus('IDLE');
   };
+  
 
   const onDragOver = (e) => {
     e.preventDefault();
